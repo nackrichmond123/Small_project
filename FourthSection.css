@@ -1,0 +1,106 @@
+.fourth-section {
+    background-color: black;
+    color: white;
+    height: 190vh;   
+}
+
+.fourth-section h1{
+    font-size: 45px;
+    text-align: center;
+}
+
+#transaction_motto{
+    font-size:smaller;
+    color: gray;
+    text-align: center;
+}
+
+.two_containers{
+    display: flex;
+    gap: 3%;
+    margin-left: 18%; 
+}
+
+.divs{
+    width: 35%;
+    height: 70vh;
+    border-radius: 20px;
+    background-color: rgba(249, 247, 247, 0.1);
+    padding: 20px;
+}
+
+
+/* The Starter div */
+.gray{
+    font-size:smaller;
+    color: gray;
+}
+
+#dem{
+    font-size: 15px;
+}
+
+#de{
+    color: gray;
+    text-align: center;
+}
+
+.btn{
+    width: 100%;
+    padding: 8px;
+    border-radius: 20px;
+    border-color: antiquewhite;
+    background-color: rgba(249, 247, 247, 0.1);
+    color: white;
+    font-size: 15px;
+}
+
+.features{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#starter hr{
+    width: 30%;
+    height: 0px;
+    margin-top: 25px;
+}
+
+/* The Enterprise divs */
+#enterprise hr{
+    width: 30%;
+    height: 0px;
+    margin-top: 25px;
+}
+
+/* Professional div styling */
+.professional{
+    width: 66%;
+    height: 40vh;
+    margin-left: 18%;
+    border-radius: 20px;
+    background-color: #142f32;
+    text-align: center;
+}
+
+#professional{
+    font-size: 25px;
+}
+
+.gray_{
+    font-size:small;
+    color: whitesmoke;
+}
+
+
+#prof_btn{
+    width: 15%;
+    padding: 8px;
+    border-radius: 20px;
+    border-color: antiquewhite;
+    background-color: rgba(249, 247, 247, 0.1);
+    color: black;
+    font-size: 15px;
+    border: none;
+    background-color: #e3ffcc;  
+}

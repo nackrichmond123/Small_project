@@ -1,0 +1,109 @@
+.containers{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.left{
+  width: 40%;
+  height: 80vh;
+  border-radius: 20px;
+  background-color: rgba(238, 233, 233, 0.6);
+}
+
+.subcontainer{
+  width: 70%;
+  height: 60vh;
+  border-radius: 20px;
+  margin: auto;
+  margin-top: 11%;
+  background-color: white;
+  padding: 10px;
+}
+
+span{
+  color: green;
+  font-size: small;
+}
+
+input{
+  margin-left: 10%;
+  border: none;
+  background-color:  rgba(238, 233, 233, 0.6);
+}
+
+#middle-input{
+  margin-left: 4%;  
+}
+
+.percent{
+  margin-left: 10%;
+  font-size: small;
+}
+
+.bars{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.bar1{
+  background-color:  #142f32;
+  width: 6%;
+  height: 80px;
+  border-radius: 3px;
+}
+
+.bar2{
+  background-color: green;
+  width: 6%;
+  height: 60px;
+  margin-top: 5%;
+  border-radius: 3px; 
+}
+
+.bar3{
+  background-color:  #142f32;
+  width: 6%;
+  height: 50px;
+  margin-top: 8%; 
+  border-radius: 3px; 
+}
+
+.bar4{
+  background-color: green;
+  width: 6%;
+  height: 60px;
+  margin-top: 5.5%;
+  border-radius: 3px; 
+}
+
+.bar5{
+  background-color:  #142f32;
+  width: 6%;
+  height: 70px; 
+  border-radius: 3px;
+}
+
+.bar6{
+  background-color: green;
+  width: 6%;
+  height: 30px;
+  margin-top: 12%;
+  border-radius: 3px; 
+}
+
+.right{
+  width: 40%;
+  height: 80vh; 
+}
+
+.right label{
+  font-size: 20px;
+  font-style: bold;
+  color: green; 
+}
+
+#benefits_motto{
+  font-style: italic;
+  font-size: small;
+}

@@ -1,0 +1,26 @@
+.last_section{
+    background-color: #142f32;
+    color: white;
+    text-align: center;
+    height: 65vh;
+}
+
+.last_section h1{
+    font-size: 45px;
+}
+
+.last_section p{
+    font-size: large;
+    color: gray;
+}
+
+#Second_WorkWithUs_btn{
+    width: 10%;
+    height: 45px;
+    padding: 10px;
+    border-radius: 20px;
+    border-color: black;
+    color: black;
+    font-size: 15px;
+    background-color: #e3ffcc;   
+}

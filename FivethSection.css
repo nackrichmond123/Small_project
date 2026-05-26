@@ -1,0 +1,68 @@
+/* This's the right div */
+.left_side{
+    width: 50%;
+    height: 70vh;
+    padding: 20px;
+    float: right;
+}
+
+.square_div{
+    width: 85%;
+    height: 70vh;
+    margin: auto;
+    border-radius: 20px;
+    background-color: #e3ffcc;
+    display: flex;
+    align-items: center;
+}
+
+.f_cirle{
+    border: 1px solid gray;
+    width: 400px;
+    height: 410px;
+    border-radius: 50%;
+    margin-left: 12%;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+}
+
+.s_cirle{
+    border: 1px solid gray;
+    width: 280px;
+    height: 290px;
+    border-radius: 50%;
+    margin-left: 15%; 
+    display: flex;
+    align-items: center;   
+}
+
+.t_cirle{
+    border: 1px solid gray;
+    width: 150px;
+    height: 160px;
+    border-radius: 50%;
+    margin-left: 21%;     
+}
+
+/* This's the left div */
+.right_side{
+    width: 45%;
+    height: 70vh;
+    padding: 20px;
+}
+
+.motivated_message{
+    color: gray;
+}
+
+/* The Button to Work with us */
+#WorkWithUs_btn{
+    width: 20%;
+    padding: 8px;
+    border-radius: 20px;
+    border-color: black;
+    color: black;
+    font-size: 15px;
+    background-color: #e3ffcc;  
+}
